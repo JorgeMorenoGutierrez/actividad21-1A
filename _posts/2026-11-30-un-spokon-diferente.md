@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "La esperanza del nekketsu"
+title:  "un spokon diferente"
 date:   2026-11-30 9:30:36 +0000
 categories: Centuria.
 tags: [historia, ao ashi, manga]
