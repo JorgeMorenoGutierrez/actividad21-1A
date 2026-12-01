@@ -1,7 +1,7 @@
 name: Desplegar sitio Jekyll en Pages
 on:
  push:
- branches: ["main"]
+ branches: ["gh-pages"]
  workflow_dispatch: # permite lanzarlo a mano desde la pestaña Actions
 permissions:
  contents: read
