@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "La esperanza del nekketsu"
-date:   2026-11-25 9:30:36 +0000
+date:   2026-11-30 9:30:36 +0000
 categories: Centuria.
 tags: [historia, ao ashi, manga]
 ---
