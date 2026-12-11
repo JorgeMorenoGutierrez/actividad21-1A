@@ -23,8 +23,8 @@ email: 13jorge03@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   En este trabajo desmostraremos nuestro conocimientos en el despligue y personalizacion de paginas estaticas,
   tocando varios aspectos y desplegandolo en vario sitios
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "http://iaw-actividad21-1b-moreno-jorge.s3-website-us-east-1.amazonaws.com" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/actividad21-1A" # the subpath of your site, e.g. /blog
+url: "https://jorgemorenogutierrez.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: Bertonfly
 github_username:  JorgeMorenoGutierrez
 
